@@ -1,1 +1,2 @@
-# AI_jobs
+Project overview
+I chose this project because the AI job market is growing really fast, and I was curious to understand what’s actually happening — like which skills are in demand, how salaries vary, and what companies are looking for.It’s a good dataset because it lets me work with real-world data and apply different techniques like data analysis, machine learning, and even some NLP. I also liked that I could turn it into a complete project by building a dashboard to visualize the insights. Overall, it connects well with my interest in AI and helps me better understand the industry and career trends.
